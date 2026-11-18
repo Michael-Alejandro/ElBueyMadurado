@@ -1,7 +1,6 @@
 // components/Home/ContactSection.tsx
 'use client';
 
-import AvSmartechSignature from "@/components/ui/AvSmartechSignature";
 import { FaWhatsapp } from "react-icons/fa";
 import ConditionalMap from "@/components/Cookies/ConditionalMap";
 
@@ -150,10 +149,6 @@ const ContactSection = () => {
         <div className="relative rounded-xl overflow-hidden border border-gray-800 shadow-lg h-[220px] md:h-[280px]">
           <ConditionalMap />
         </div>
-      </div>
-
-      <div className="mt-7 flex justify-center">
-        <AvSmartechSignature variant="contact" />
       </div>
     </section>
   );
