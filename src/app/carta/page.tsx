@@ -167,7 +167,6 @@ export default function CartaPage() {
       'tarta de la abuela',
       'tarta crujiente de almendras',
       'tarta dubái',
-      'tarta de leche merengada',
       'tiramisú de pistacho',
       'tarta de queso donostiarra con turrón',
     ];

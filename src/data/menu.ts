@@ -520,14 +520,6 @@ export const menuItems: MenuItem[] = [
   precio: "7€",
 },
 {
-  id: "pos-17",
-  categoria: "Postres",
-  nombre: "Tarta de leche merengada",
-  descripcion:
-    "Suave y cremosa tarta de leche merengada con toques de canela y limón.",
-  precio: "7€",
-},
-{
   id: "pos-18",
   categoria: "Postres",
   nombre: "Tiramisú de pistacho",

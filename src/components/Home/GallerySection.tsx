@@ -36,7 +36,6 @@ export default function GallerySection() {
       { src: '/assets/images/burger-salsa.webp', alt: 'Hamburguesa con queso fundido y salsa' },
       { src: '/assets/images/burger-cecina.webp', alt: 'Hamburguesa con cecina y patatas fritas' },
       { src: '/assets/images/carne6.webp', alt: 'Pieza de carne madurada muy veteada junto al fuego' },
-      { src: '/assets/images/carne7.webp', alt: 'Lomo de vaca madurado sobre una mesa de madera' },
       { src: '/assets/images/burger-cheddar.webp', alt: 'Hamburguesa con cheddar fundido y salsa' },
       { src: '/assets/images/local-equipo.webp', alt: 'Dos personas se abrazan en el local' },
     ],
