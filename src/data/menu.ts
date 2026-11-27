@@ -377,14 +377,6 @@ export const menuItems: MenuItem[] = [
     detalle: "",
   },
   {
-    id: "car-3",
-    categoria: "Carnes",
-    nombre: "Chuletón VACA WAGYU",
-    descripcion: "Chuletón de vaca Wagyu con +180 días de maduración. Pieza exclusiva hasta fin de existencias.",
-    precio: "100€/kg",
-    detalle: "50€",
-  },
-  {
     id: "car-4",
     categoria: "Carnes",
     nombre: "Chuletón GOLD",
