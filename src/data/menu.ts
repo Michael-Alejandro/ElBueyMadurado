@@ -200,10 +200,10 @@ export const menuItems: MenuItem[] = [
     id: "ham-11",
     categoria: "Hamburguesas",
     tipo: "Hamburguesa",
-    nombre: "La Navarra",
+    nombre: "Royal Buey",
     descripcion:
-      "Burger del mes de noviembre: 180 g de carne de chuletón de vaca frisona madurada, queso Idiazábal de oveja ahumado, pimientos del piquillo y mayonesa de chistorra.",
-    precio: "17€",
+      "Burger del mes de diciembre: 180 g de carne de chuletón de buey madurado más de 300 días, cecina de wagyu, queso Idiazábal ahumado La Leze y crema de mantequilla tostada con leche de oveja.\nUnidades exclusivas: 5 diarias.",
+    precio: "30€",
   },
   {
     id: "ham-14",

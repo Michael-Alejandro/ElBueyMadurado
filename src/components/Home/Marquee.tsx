@@ -6,19 +6,21 @@ export default function Marquee() {
       <div className="marquee">
         <div className="marquee-track">
           <span>
-            🍔 BURGER DEL MES DE NOVIEMBRE 🍔 LA NAVARRA ·
-            Carne de chuletón de vaca frisona madurada ·
-            queso Idiazábal de oveja ahumado ·
-            pimientos del piquillo ·
-            mayonesa de chistorra
+            🍔 BURGER DEL MES DE DICIEMBRE 🍔 ROYAL BUEY ·
+            180 g de chuletón de buey madurado +300 días ·
+            cecina de wagyu ·
+            queso Idiazábal ahumado La Leze ·
+            crema de mantequilla tostada con leche de oveja ·
+            solo 5 unidades diarias
           </span>
 
           <span>
-            🍔 BURGER DEL MES DE NOVIEMBRE 🍔 LA NAVARRA ·
-            Carne de chuletón de vaca frisona madurada ·
-            queso Idiazábal de oveja ahumado ·
-            pimientos del piquillo ·
-            mayonesa de chistorra
+            🍔 BURGER DEL MES DE DICIEMBRE 🍔 ROYAL BUEY ·
+            180 g de chuletón de buey madurado +300 días ·
+            cecina de wagyu ·
+            queso Idiazábal ahumado La Leze ·
+            crema de mantequilla tostada con leche de oveja ·
+            solo 5 unidades diarias
           </span>
         </div>
       </div>
